@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body 
+{
+  font-family: sans-serif;
+  background: url('background.png')no-repeat center center/cover;
+  background-size: cover;
+  background-position: center;
+  justify-content: center;
+  align-items: center;
+  height: 76vh;
+}
+h2 
+{
+  text-align: center;
+  color: #ffffff;
+  padding-top: 13px;
+  font-size: 2.4rem;
+}
+.container 
+{
+  padding: 20px 30px;
+  margin-top: 180px;
+  margin-left: 770px;
+  border-radius: 10px;
+  box-shadow: 0 0 100px darkgray; 
+  width: 100%;
+  max-width: 400px;
+  height: 220px;
+}
+.converter input 
+{
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+.currencydowns 
+{
+  margin-left: 55px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+select, button
+{
+  border-radius: 12px;
+  padding: 10px;
+  margin-top: 7px;
+  font-size: 16px;
+  flex: 1;
+}
+#swap-btn 
+{
+  width: 50px;
+  cursor: pointer;
+}
+#result 
+{
+  color: #ffffff;
+  padding-top: 20px;
+  text-align: center;
+  font-weight: bold;
+}
